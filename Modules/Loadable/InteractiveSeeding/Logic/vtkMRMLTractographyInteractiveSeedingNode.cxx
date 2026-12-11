@@ -342,7 +342,9 @@ void vtkMRMLTractographyInteractiveSeedingNode::ReadXMLAttributes(const char** a
         this->WriteToFile = 0;
         }
       }
-    else if (!strcmp(attName, "DisplayMode"))
+    // WriteXML writes "displayMode"; also accept "DisplayMode", which this method
+    // used to expect.
+    else if (!strcmp(attName, "displayMode") || !strcmp(attName, "DisplayMode"))
       {
       std::stringstream ss;
       ss << attValue;
