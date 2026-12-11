@@ -60,8 +60,9 @@ class WorkflowConfiguration(object):
 
     def post_widget_init(self, widget_name, widget):
         if widget_name == 'dicom2nrrd':
-            for child in widget.findChildren(qt.QWidget, qt.QRegExp('.*FormWidget')):
-                child.setVisible('DICOM' in child.name)
+            for child in widget.findChildren(qt.QWidget):
+                if 'FormWidget' in child.objectName:
+                    child.setVisible('DICOM' in child.objectName)
 
 
     def on_entry_dicom2nrrd(self, step_object, coming_from, transition_type, data):
