@@ -1,9 +1,9 @@
 <map id="vtkMRMLTractographyDisplayDisplayableManager" name="vtkMRMLTractographyDisplayDisplayableManager">
-<area shape="rect" id="Node000001" title=" " alt="" coords="28,183,243,223"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="5,80,223,120"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="123,133,134,182,129,183,118,134"/>
-<area shape="rect" id="Node000003" href="$classvtkMRMLFiberBundleNode.html" title=" " alt="" coords="247,87,442,113"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="310,121,176,185,174,180,307,116"/>
-<area shape="rect" id="Node000004" title=" " alt="" coords="266,5,423,31"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="347,44,347,87,342,87,342,44"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="28,200,242,245"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,82,222,127"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="122,140,133,200,128,199,118,144"/>
+<area shape="rect" id="Node000003" href="$classvtkMRMLFiberBundleNode.html" title=" " alt="" coords="246,91,440,118"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="309,126,175,202,173,197,304,126"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="265,5,421,33"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="344,46,345,91,340,89,341,51"/>
 </map>

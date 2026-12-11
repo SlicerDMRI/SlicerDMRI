@@ -4,7 +4,7 @@ var searchData=
   ['neurosurgicalplanningtutorialtractographyselftestlogic_1',['NeurosurgicalPlanningTutorialTractographySelfTestLogic',['../classNsgPlanTracto_1_1NeurosurgicalPlanningTutorialTractographySelfTestLogic.html',1,'NsgPlanTracto']]],
   ['neurosurgicalplanningtutorialtractographyselftesttest_2',['NeurosurgicalPlanningTutorialTractographySelfTestTest',['../classNsgPlanTracto_1_1NeurosurgicalPlanningTutorialTractographySelfTestTest.html',1,'NsgPlanTracto']]],
   ['neurosurgicalplanningtutorialtractographyselftestwidget_3',['NeurosurgicalPlanningTutorialTractographySelfTestWidget',['../classNsgPlanTracto_1_1NeurosurgicalPlanningTutorialTractographySelfTestWidget.html',1,'NsgPlanTracto']]],
-  ['new_4',['new',['../classvtkHyperStreamlineDTMRI.html#a4e213eb190c9c7d4e34fc3f4aa1e019b',1,'vtkHyperStreamlineDTMRI::New()'],['../classvtkPreciseHyperStreamline.html#aa9deb7cc37f2f93d183a70f581d35639',1,'vtkPreciseHyperStreamline::New()']]],
+  ['new_4',['New',['../classvtkHyperStreamlineDTMRI.html#a4e213eb190c9c7d4e34fc3f4aa1e019b',1,'vtkHyperStreamlineDTMRI::New()'],['../classvtkPreciseHyperStreamline.html#aa9deb7cc37f2f93d183a70f581d35639',1,'vtkPreciseHyperStreamline::New()']]],
   ['niftifile_5',['NIfTIFile',['../classNIfTIFile_1_1NIfTIFile.html',1,'NIfTIFile']]],
   ['niftifilefilereader_6',['NIfTIFileFileReader',['../classNIfTIFile_1_1NIfTIFileFileReader.html',1,'NIfTIFile']]],
   ['niftifilefilewriter_7',['NIfTIFileFileWriter',['../classNIfTIFile_1_1NIfTIFileFileWriter.html',1,'NIfTIFile']]],

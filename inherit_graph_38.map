@@ -1,11 +1,11 @@
 <map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
-<area shape="rect" id="Node000000" title=" " alt="" coords="5,55,172,80"/>
-<area shape="rect" id="Node000001" href="$classvtkPolyDataColorLinesByOrientation.html" title="Colors the lines in the polydata by their mean orientation." alt="" coords="220,5,480,31"/>
-<area shape="poly" id="edge94_Node000000_Node000001" title=" " alt="" coords="168,49,220,39,279,28,280,33,220,45,169,55"/>
-<area shape="rect" id="Node000002" href="$classvtkPolyDataTensorToColor.html" title="Calculates scalar values from vtkPolyData tensors." alt="" coords="254,55,446,80"/>
-<area shape="poly" id="edge95_Node000000_Node000002" title=" " alt="" coords="186,65,254,65,254,70,186,70"/>
-<area shape="rect" id="Node000003" href="$classvtkPreciseHyperStreamline.html" title="Generate hyperstreamline in arbitrary dataset." alt="" coords="250,104,450,129"/>
-<area shape="poly" id="edge96_Node000000_Node000003" title=" " alt="" coords="171,80,282,101,281,107,170,85"/>
-<area shape="rect" id="Node000004" href="$classvtkPreciseHyperStreamlinePoints.html" title=" " alt="" coords="528,97,728,137"/>
-<area shape="poly" id="edge97_Node000003_Node000004" title=" " alt="" coords="464,114,528,114,528,119,464,119"/>
+<area shape="rect" id="Node000000" title=" " alt="" coords="5,57,171,85"/>
+<area shape="rect" id="Node000001" href="$classvtkPolyDataColorLinesByOrientation.html" title="Colors the lines in the polydata by their mean orientation." alt="" coords="219,5,478,33"/>
+<area shape="poly" id="edge94_Node000000_Node000001" title=" " alt="" coords="175,51,278,32,273,35,177,56"/>
+<area shape="rect" id="Node000002" href="$classvtkPolyDataTensorToColor.html" title="Calculates scalar values from vtkPolyData tensors." alt="" coords="253,57,444,85"/>
+<area shape="poly" id="edge95_Node000000_Node000002" title=" " alt="" coords="186,69,255,70,250,72,186,74"/>
+<area shape="rect" id="Node000003" href="$classvtkPreciseHyperStreamline.html" title="Generate hyperstreamline in arbitrary dataset." alt="" coords="249,109,448,137"/>
+<area shape="poly" id="edge96_Node000000_Node000003" title=" " alt="" coords="176,86,278,108,273,109,176,91"/>
+<area shape="rect" id="Node000004" href="$classvtkPreciseHyperStreamlinePoints.html" title=" " alt="" coords="526,101,725,146"/>
+<area shape="poly" id="edge97_Node000003_Node000004" title=" " alt="" coords="463,121,528,123,523,123,463,126"/>
 </map>

@@ -1,6 +1,6 @@
 <map id="TemplateKey.TemplateKeyTest" name="TemplateKey.TemplateKeyTest">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,79,224,104"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="11,5,219,31"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="109,44,110,78,105,79,103,45"/>
-<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="126,45,124,79,119,78,121,44"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,81,223,109"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="10,5,218,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="107,47,109,82,104,80,103,50"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="125,47,123,82,119,79,121,50"/>
 </map>

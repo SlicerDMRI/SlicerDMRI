@@ -1,5 +1,5 @@
 <map id="DICOM2FullBrainTractographyLib.workflow_support.GeneralizedStep" name="DICOM2FullBrainTractographyLib.workflow_support.GeneralizedStep">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,79,276,119"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="38,5,243,31"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="143,44,143,79,138,79,138,44"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,81,276,126"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="38,5,243,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="142,47,143,82,138,79,139,51"/>
 </map>

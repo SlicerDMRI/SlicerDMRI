@@ -1,55 +1,55 @@
 <map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
-<area shape="rect" id="Node000000" title=" " alt="" coords="5,783,68,809"/>
-<area shape="rect" id="Node000001" href="$classDICOM2FullBrainTractography_1_1DICOM2FullBrainTractography.html" title=" " alt="" coords="138,5,357,45"/>
-<area shape="poly" id="edge4_Node000000_Node000001" title=" " alt="" coords="36,769,44,613,59,387,82,174,97,98,105,72,114,56,136,38,139,42,118,59,110,74,102,99,87,174,64,387,49,613,42,770"/>
-<area shape="rect" id="Node000002" href="$classDICOM2FullBrainTractography_1_1DICOM2FullBrainTractographyWidget.html" title=" " alt="" coords="116,69,379,109"/>
-<area shape="poly" id="edge5_Node000000_Node000002" title=" " alt="" coords="37,769,45,625,61,419,84,226,98,158,114,120,128,107,131,111,118,123,103,159,89,227,66,420,50,625,42,770"/>
-<area shape="rect" id="Node000003" href="$classDICOM2FullBrainTractographyLib_1_1full__tractography__workflow_1_1Slicelet.html" title=" " alt="" coords="135,134,360,189"/>
-<area shape="poly" id="edge6_Node000000_Node000003" title=" " alt="" coords="35,769,37,649,46,478,56,391,70,311,89,244,101,218,114,198,133,182,136,186,118,202,105,221,94,246,75,312,61,392,51,479,42,649,40,769"/>
-<area shape="rect" id="Node000005" href="$classDICOM2FullBrainTractographyLib_1_1full__tractography__workflow_1_1WorkflowConfiguration.html" title=" " alt="" coords="135,213,360,267"/>
-<area shape="poly" id="edge8_Node000000_Node000005" title=" " alt="" coords="36,769,40,663,51,517,61,442,74,374,92,318,114,278,132,262,136,266,118,282,97,320,80,375,66,443,56,517,45,664,41,770"/>
-<area shape="rect" id="Node000006" href="$classDICOM2FullBrainTractographyLib_1_1workflow__support_1_1Workflow.html" title=" " alt="" coords="135,292,359,332"/>
-<area shape="poly" id="edge9_Node000000_Node000006" title=" " alt="" coords="36,769,42,675,54,547,64,482,77,424,94,376,114,342,133,327,137,331,118,346,99,378,82,425,70,483,60,548,47,675,42,769"/>
-<area shape="rect" id="Node000007" href="$classDICOMDiffusionVolumePlugin_1_1DICOMDiffusionVolumePlugin.html" title=" " alt="" coords="138,356,357,396"/>
-<area shape="poly" id="edge10_Node000000_Node000007" title=" " alt="" coords="37,769,44,687,58,578,81,475,96,434,114,406,136,390,139,394,118,410,101,437,86,476,64,579,50,688,42,770"/>
-<area shape="rect" id="Node000008" href="$classDICOMTractographyPlugin_1_1DICOMTractographyPlugin.html" title=" " alt="" coords="150,420,345,460"/>
-<area shape="poly" id="edge11_Node000000_Node000008" title=" " alt="" coords="38,770,47,700,63,610,85,526,99,493,114,470,130,458,148,449,151,453,133,462,118,474,103,495,90,528,68,611,53,700,43,770"/>
-<area shape="rect" id="Node000009" href="$classFiberBundleToLabelMap_1_1FiberBundleToLabelMap.html" title=" " alt="" coords="141,484,353,524"/>
-<area shape="poly" id="edge12_Node000000_Node000009" title=" " alt="" coords="35,769,39,719,50,656,60,623,74,591,91,560,114,534,139,517,142,522,118,538,96,564,78,593,65,625,55,657,44,720,40,770"/>
-<area shape="rect" id="Node000010" href="$classFiberBundleToLabelMap_1_1FiberBundleToLabelMapLogic.html" title=" " alt="" coords="141,548,353,588"/>
-<area shape="poly" id="edge13_Node000000_Node000010" title=" " alt="" coords="38,769,45,731,59,685,81,638,96,617,114,598,139,582,142,587,118,602,100,620,86,641,64,687,51,732,43,770"/>
-<area shape="rect" id="Node000011" href="$classFiberBundleToLabelMap_1_1FiberBundleToLabelMapWidget.html" title=" " alt="" coords="141,612,353,652"/>
-<area shape="poly" id="edge14_Node000000_Node000011" title=" " alt="" coords="44,769,69,715,89,686,114,662,140,647,142,652,118,666,93,690,74,717,49,772"/>
-<area shape="rect" id="Node000012" href="$classNIfTIFile_1_1NIfTIFileFileReader.html" title=" " alt="" coords="146,677,349,702"/>
-<area shape="poly" id="edge15_Node000000_Node000012" title=" " alt="" coords="52,770,79,739,115,711,145,699,147,704,117,716,83,743,56,773"/>
-<area shape="rect" id="Node000013" href="$classNIfTIFile_1_1NIfTIFileFileWriter.html" title=" " alt="" coords="149,726,346,751"/>
-<area shape="poly" id="edge16_Node000000_Node000013" title=" " alt="" coords="77,775,115,761,167,749,168,754,117,767,79,780"/>
-<area shape="rect" id="Node000014" href="$classNsgPlanTracto_1_1NeurosurgicalPlanningTutorialTractographySelfTest.html" title=" " alt="" coords="117,776,378,816"/>
-<area shape="poly" id="edge17_Node000000_Node000014" title=" " alt="" coords="82,793,116,793,116,799,82,799"/>
-<area shape="rect" id="Node000015" href="$classNsgPlanTracto_1_1NeurosurgicalPlanningTutorialTractographySelfTestLogic.html" title=" " alt="" coords="130,841,365,895"/>
-<area shape="poly" id="edge18_Node000000_Node000015" title=" " alt="" coords="81,812,117,825,154,838,152,843,115,831,79,817"/>
-<area shape="rect" id="Node000016" href="$classNsgPlanTracto_1_1NeurosurgicalPlanningTutorialTractographySelfTestWidget.html" title=" " alt="" coords="130,919,365,974"/>
-<area shape="poly" id="edge19_Node000000_Node000016" title=" " alt="" coords="52,819,78,863,96,886,118,905,138,917,136,922,114,909,92,889,74,866,47,822"/>
-<area shape="rect" id="Node000017" href="$classRegisterDMRIModuleTemplates_1_1RegisterDMRIModuleTemplates.html" title=" " alt="" coords="132,999,363,1039"/>
-<area shape="poly" id="edge20_Node000000_Node000017" title=" " alt="" coords="44,822,51,858,65,902,87,946,118,983,137,996,134,1001,114,987,82,949,60,904,46,860,39,823"/>
-<area shape="rect" id="Node000018" href="$classSlicerMRBTest_1_1SlicerMRBTest.html" title=" " alt="" coords="142,1063,353,1089"/>
-<area shape="poly" id="edge21_Node000000_Node000018" title=" " alt="" coords="40,822,44,871,55,933,65,965,78,996,96,1024,118,1049,143,1064,140,1069,114,1053,91,1027,73,998,60,967,50,934,38,872,35,823"/>
-<area shape="rect" id="Node000019" href="$classSlicerMRBTest_1_1SlicerMRBTestWidget.html" title=" " alt="" coords="142,1113,353,1153"/>
-<area shape="poly" id="edge22_Node000000_Node000019" title=" " alt="" coords="44,822,54,888,70,971,91,1048,104,1078,118,1098,143,1116,140,1120,114,1102,99,1081,86,1050,65,972,48,888,39,823"/>
-<area shape="rect" id="Node000020" href="$classTractographyExportPLY_1_1It.html" title=" " alt="" coords="157,1178,337,1203"/>
-<area shape="poly" id="edge23_Node000000_Node000020" title=" " alt="" coords="43,823,50,902,64,1004,87,1101,101,1139,118,1163,136,1177,158,1185,156,1190,134,1181,114,1167,97,1141,82,1103,59,1005,45,902,37,823"/>
-<area shape="rect" id="Node000021" href="$classfiber__visibility__crash2438_1_1fiber__visibility__crash2438.html" title=" " alt="" coords="137,1228,358,1268"/>
-<area shape="poly" id="edge24_Node000000_Node000021" title=" " alt="" coords="42,822,48,910,62,1027,85,1140,100,1184,118,1213,138,1228,135,1232,114,1216,95,1186,79,1141,57,1028,43,911,37,823"/>
-<area shape="rect" id="Node000022" href="$classfiber__visibility__crash2438_1_1fiber__visibility__crash2438Logic.html" title=" " alt="" coords="137,1292,358,1332"/>
-<area shape="poly" id="edge25_Node000000_Node000022" title=" " alt="" coords="41,823,46,923,57,1060,67,1129,81,1192,97,1244,118,1278,138,1294,135,1298,114,1282,92,1246,75,1194,62,1130,52,1061,40,924,36,823"/>
-<area shape="rect" id="Node000023" href="$classfiber__visibility__crash2438_1_1fiber__visibility__crash2438Widget.html" title=" " alt="" coords="137,1356,358,1396"/>
-<area shape="poly" id="edge26_Node000000_Node000023" title=" " alt="" coords="41,822,43,934,53,1091,63,1170,77,1243,95,1302,106,1325,118,1342,138,1358,135,1362,114,1346,101,1328,90,1304,72,1244,58,1171,48,1091,38,935,35,822"/>
-<area shape="rect" id="Node000024" href="$classtest__tractography__display_1_1TestTractographyDisplayLogic.html" title=" " alt="" coords="140,1420,355,1460"/>
-<area shape="poly" id="edge27_Node000000_Node000024" title=" " alt="" coords="40,822,41,946,49,1121,59,1211,73,1293,92,1361,104,1387,118,1406,141,1424,138,1428,114,1410,100,1389,87,1363,68,1295,54,1212,44,1122,36,946,35,822"/>
-<area shape="rect" id="Node000025" href="$classtest__tractography__display_1_1test__tractography__display.html" title=" " alt="" coords="138,1484,357,1524"/>
-<area shape="poly" id="edge28_Node000000_Node000025" title=" " alt="" coords="42,822,50,967,66,1173,89,1366,103,1434,118,1470,139,1487,136,1491,114,1474,98,1435,84,1367,61,1173,45,967,37,823"/>
-<area shape="rect" id="Node000026" href="$classtest__tractography__display_1_1test__tractography__displayWidget.html" title=" " alt="" coords="138,1548,357,1588"/>
-<area shape="poly" id="edge29_Node000000_Node000026" title=" " alt="" coords="42,822,49,979,64,1206,87,1419,102,1494,110,1519,118,1534,139,1551,136,1555,114,1538,105,1521,97,1495,82,1419,59,1206,44,980,36,823"/>
-<area shape="rect" id="Node000004" href="$classDICOM2FullBrainTractographyLib_1_1full__tractography__workflow_1_1full__tractography__workflow__slicelet.html" title=" " alt="" coords="427,134,673,189"/>
-<area shape="poly" id="edge7_Node000003_Node000004" title=" " alt="" coords="374,159,426,159,426,164,374,164"/>
+<area shape="rect" id="Node000000" title=" " alt="" coords="5,842,67,870"/>
+<area shape="rect" id="Node000001" href="$classDICOM2FullBrainTractography_1_1DICOM2FullBrainTractography.html" title=" " alt="" coords="137,5,354,50"/>
+<area shape="poly" id="edge4_Node000000_Node000001" title=" " alt="" coords="36,826,42,658,57,415,67,294,79,187,95,106,103,78,113,61,138,42,135,47,117,64,108,80,100,107,85,188,72,295,62,416,48,658,41,827"/>
+<area shape="rect" id="Node000002" href="$classDICOM2FullBrainTractography_1_1DICOM2FullBrainTractographyWidget.html" title=" " alt="" coords="115,75,376,119"/>
+<area shape="poly" id="edge5_Node000000_Node000002" title=" " alt="" coords="36,826,44,671,59,450,82,244,96,171,104,146,113,130,128,118,126,122,117,133,109,148,101,172,87,245,64,451,49,671,41,826"/>
+<area shape="rect" id="Node000003" href="$classDICOM2FullBrainTractographyLib_1_1full__tractography__workflow_1_1Slicelet.html" title=" " alt="" coords="133,144,358,205"/>
+<area shape="poly" id="edge6_Node000000_Node000003" title=" " alt="" coords="34,826,35,697,44,515,53,421,67,336,86,265,99,237,113,215,134,198,132,203,117,219,103,239,91,267,72,337,58,422,49,515,40,697,40,826"/>
+<area shape="rect" id="Node000005" href="$classDICOM2FullBrainTractographyLib_1_1full__tractography__workflow_1_1WorkflowConfiguration.html" title=" " alt="" coords="133,229,358,290"/>
+<area shape="poly" id="edge8_Node000000_Node000005" title=" " alt="" coords="35,826,38,713,49,556,58,476,72,403,90,343,113,301,134,284,131,289,117,304,95,345,77,405,64,477,54,557,43,713,40,827"/>
+<area shape="rect" id="Node000006" href="$classDICOM2FullBrainTractographyLib_1_1workflow__support_1_1Workflow.html" title=" " alt="" coords="134,315,357,359"/>
+<area shape="poly" id="edge9_Node000000_Node000006" title=" " alt="" coords="35,826,40,724,52,588,62,520,75,457,92,406,113,370,135,354,132,359,117,373,96,408,80,459,67,521,57,589,45,725,41,826"/>
+<area shape="rect" id="Node000007" href="$classDICOMDiffusionVolumePlugin_1_1DICOMDiffusionVolumePlugin.html" title=" " alt="" coords="137,384,354,429"/>
+<area shape="poly" id="edge10_Node000000_Node000007" title=" " alt="" coords="36,826,43,738,56,623,79,512,94,469,113,439,137,422,135,427,117,443,99,471,84,514,62,623,48,739,41,827"/>
+<area shape="rect" id="Node000008" href="$classDICOMTractographyPlugin_1_1DICOMTractographyPlugin.html" title=" " alt="" coords="148,453,342,498"/>
+<area shape="poly" id="edge11_Node000000_Node000008" title=" " alt="" coords="37,826,46,751,61,657,83,567,97,533,113,509,129,496,149,486,146,491,131,500,117,512,102,535,88,569,66,658,51,752,43,826"/>
+<area shape="rect" id="Node000009" href="$classFiberBundleToLabelMap_1_1FiberBundleToLabelMap.html" title=" " alt="" coords="140,523,351,567"/>
+<area shape="poly" id="edge12_Node000000_Node000009" title=" " alt="" coords="34,826,37,773,48,707,58,672,71,638,90,606,113,578,140,560,138,565,116,582,94,609,76,640,63,673,53,708,42,774,39,826"/>
+<area shape="rect" id="Node000010" href="$classFiberBundleToLabelMap_1_1FiberBundleToLabelMapLogic.html" title=" " alt="" coords="140,592,351,637"/>
+<area shape="poly" id="edge13_Node000000_Node000010" title=" " alt="" coords="37,826,44,786,58,737,80,689,95,667,113,647,140,630,138,635,116,651,99,670,84,692,63,739,49,787,43,826"/>
+<area shape="rect" id="Node000011" href="$classFiberBundleToLabelMap_1_1FiberBundleToLabelMapWidget.html" title=" " alt="" coords="140,661,351,706"/>
+<area shape="poly" id="edge14_Node000000_Node000011" title=" " alt="" coords="43,826,69,770,88,741,113,716,141,701,138,706,116,720,92,744,73,773,49,828"/>
+<area shape="rect" id="Node000012" href="$classNIfTIFile_1_1NIfTIFileFileReader.html" title=" " alt="" coords="144,730,346,758"/>
+<area shape="poly" id="edge15_Node000000_Node000012" title=" " alt="" coords="52,828,78,796,113,768,145,756,142,760,116,773,82,800,57,830"/>
+<area shape="rect" id="Node000013" href="$classNIfTIFile_1_1NIfTIFileFileWriter.html" title=" " alt="" coords="147,782,344,810"/>
+<area shape="poly" id="edge16_Node000000_Node000013" title=" " alt="" coords="77,833,114,818,158,808,154,812,115,824,81,837"/>
+<area shape="rect" id="Node000014" href="$classNsgPlanTracto_1_1NeurosurgicalPlanningTutorialTractographySelfTest.html" title=" " alt="" coords="115,833,376,878"/>
+<area shape="poly" id="edge17_Node000000_Node000014" title=" " alt="" coords="80,854,117,854,113,858,84,858"/>
+<area shape="rect" id="Node000015" href="$classNsgPlanTracto_1_1NeurosurgicalPlanningTutorialTractographySelfTestLogic.html" title=" " alt="" coords="128,902,362,964"/>
+<area shape="poly" id="edge18_Node000000_Node000015" title=" " alt="" coords="80,874,116,888,147,900,143,903,114,893,82,878"/>
+<area shape="rect" id="Node000016" href="$classNsgPlanTracto_1_1NeurosurgicalPlanningTutorialTractographySelfTestWidget.html" title=" " alt="" coords="128,988,362,1049"/>
+<area shape="poly" id="edge19_Node000000_Node000016" title=" " alt="" coords="48,881,77,930,95,953,116,974,134,986,130,988,113,978,91,957,73,932,49,887"/>
+<area shape="rect" id="Node000017" href="$classRegisterDMRIModuleTemplates_1_1RegisterDMRIModuleTemplates.html" title=" " alt="" coords="131,1073,360,1118"/>
+<area shape="poly" id="edge20_Node000000_Node000017" title=" " alt="" coords="40,882,49,924,63,971,84,1019,99,1040,116,1059,134,1072,129,1074,113,1063,95,1044,80,1021,58,973,44,925,40,888"/>
+<area shape="rect" id="Node000018" href="$classSlicerMRBTest_1_1SlicerMRBTest.html" title=" " alt="" coords="141,1142,350,1170"/>
+<area shape="poly" id="edge21_Node000000_Node000018" title=" " alt="" coords="36,882,41,937,52,1004,61,1038,75,1071,93,1102,116,1128,142,1145,138,1147,113,1132,89,1105,70,1074,56,1040,46,1005,36,938,36,887"/>
+<area shape="rect" id="Node000019" href="$classSlicerMRBTest_1_1SlicerMRBTestWidget.html" title=" " alt="" coords="141,1193,350,1238"/>
+<area shape="poly" id="edge22_Node000000_Node000019" title=" " alt="" coords="40,882,52,955,68,1043,89,1126,102,1158,117,1179,143,1198,138,1200,113,1183,98,1160,84,1128,63,1045,47,956,41,888"/>
+<area shape="rect" id="Node000020" href="$classTractographyExportPLY_1_1It.html" title=" " alt="" coords="156,1262,335,1290"/>
+<area shape="poly" id="edge23_Node000000_Node000020" title=" " alt="" coords="39,883,48,970,62,1079,84,1182,99,1222,117,1248,135,1262,158,1271,153,1274,132,1266,113,1252,94,1224,79,1184,57,1080,43,970,39,888"/>
+<area shape="rect" id="Node000021" href="$classfiber__visibility__crash2438_1_1fiber__visibility__crash2438.html" title=" " alt="" coords="135,1313,356,1358"/>
+<area shape="poly" id="edge24_Node000000_Node000021" title=" " alt="" coords="38,882,47,978,60,1103,69,1165,82,1222,98,1268,117,1299,137,1316,132,1318,113,1303,93,1270,77,1223,64,1166,54,1104,41,979,38,887"/>
+<area shape="rect" id="Node000022" href="$classfiber__visibility__crash2438_1_1fiber__visibility__crash2438Logic.html" title=" " alt="" coords="135,1383,356,1427"/>
+<area shape="poly" id="edge25_Node000000_Node000022" title=" " alt="" coords="38,883,44,992,55,1137,65,1211,78,1277,95,1332,117,1369,137,1386,132,1387,113,1372,90,1334,73,1278,60,1211,50,1138,39,993,38,888"/>
+<area shape="rect" id="Node000023" href="$classfiber__visibility__crash2438_1_1fiber__visibility__crash2438Widget.html" title=" " alt="" coords="135,1452,356,1497"/>
+<area shape="poly" id="edge26_Node000000_Node000023" title=" " alt="" coords="37,882,41,1005,51,1171,60,1255,74,1332,93,1395,104,1419,117,1438,138,1455,132,1457,113,1441,99,1422,88,1397,69,1333,55,1256,46,1171,36,1005,37,888"/>
+<area shape="rect" id="Node000024" href="$classtest__tractography__display_1_1TestTractographyDisplayLogic.html" title=" " alt="" coords="138,1521,352,1566"/>
+<area shape="poly" id="edge27_Node000000_Node000024" title=" " alt="" coords="39,882,50,1026,66,1224,89,1408,102,1473,117,1507,141,1527,135,1528,113,1511,97,1474,84,1409,61,1225,45,1027,39,888"/>
+<area shape="rect" id="Node000025" href="$classtest__tractography__display_1_1test__tractography__display.html" title=" " alt="" coords="137,1591,354,1635"/>
+<area shape="poly" id="edge28_Node000000_Node000025" title=" " alt="" coords="39,882,49,1040,64,1260,87,1465,101,1538,109,1562,117,1577,139,1595,133,1596,113,1580,104,1564,96,1539,82,1466,59,1260,44,1040,38,888"/>
+<area shape="rect" id="Node000026" href="$classtest__tractography__display_1_1test__tractography__displayWidget.html" title=" " alt="" coords="137,1660,354,1705"/>
+<area shape="poly" id="edge29_Node000000_Node000026" title=" " alt="" coords="38,882,48,1053,62,1295,72,1416,85,1522,100,1603,108,1630,117,1646,139,1665,134,1665,113,1649,103,1632,95,1604,80,1523,67,1416,57,1295,42,1053,38,888"/>
+<area shape="rect" id="Node000004" href="$classDICOM2FullBrainTractographyLib_1_1full__tractography__workflow_1_1full__tractography__workflow__slicelet.html" title=" " alt="" coords="424,144,669,205"/>
+<area shape="poly" id="edge7_Node000003_Node000004" title=" " alt="" coords="371,172,426,173,421,176,375,176"/>
 </map>

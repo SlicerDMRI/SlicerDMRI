@@ -1,7 +1,7 @@
 <map id="vtkMRMLFiberBundleGlyphDisplayNode" name="vtkMRMLFiberBundleGlyphDisplayNode">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,152,287,177"/>
-<area shape="rect" id="Node000002" href="$classvtkMRMLFiberBundleDisplayNode.html" title=" " alt="" coords="25,79,267,104"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="149,118,149,152,143,152,143,118"/>
-<area shape="rect" id="Node000003" title=" " alt="" coords="43,5,249,31"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="149,44,149,79,143,79,143,44"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,157,286,184"/>
+<area shape="rect" id="Node000002" href="$classvtkMRMLFiberBundleDisplayNode.html" title=" " alt="" coords="24,81,267,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="147,123,148,157,143,155,144,126"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="43,5,248,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="147,47,148,81,143,80,144,51"/>
 </map>

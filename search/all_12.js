@@ -18,7 +18,7 @@ var searchData=
   ['test_5freadgoldstandard_15',['test_ReadGoldStandard',['../classTRXFile_1_1TRXFileTest.html#a560f5cc5f5718ada8d2d3279fcb9fd30',1,'TRXFile::TRXFileTest']]],
   ['test_5froundtrip_16',['test_RoundTrip',['../classTRXFile_1_1TRXFileTest.html#a047be918018872cf2994bc3869dc2af3',1,'TRXFile::TRXFileTest']]],
   ['test_5fslicermrb_17',['test_SlicerMRB',['../classSlicerMRBTest_1_1SlicerMRB.html#a224bff311b0177981686be4ff664078c',1,'SlicerMRBTest::SlicerMRB']]],
-  ['test_5ftemplatekey1_18',['test_templatekey1',['../classTemplateKey_1_1TemplateKeyTest.html#a45e030695d19b480db1144204db1690c',1,'TemplateKey.TemplateKeyTest.test_TemplateKey1(self)'],['../classTemplateKey_1_1TemplateKeyTest.html#a45e030695d19b480db1144204db1690c',1,'TemplateKey.TemplateKeyTest.test_TemplateKey1(self)']]],
+  ['test_5ftemplatekey1_18',['test_TemplateKey1',['../classTemplateKey_1_1TemplateKeyTest.html#a45e030695d19b480db1144204db1690c',1,'TemplateKey.TemplateKeyTest.test_TemplateKey1(self)'],['../classTemplateKey_1_1TemplateKeyTest.html#a45e030695d19b480db1144204db1690c',1,'TemplateKey.TemplateKeyTest.test_TemplateKey1(self)']]],
   ['test_5ftractography_5fdisplay_19',['test_tractography_display',['../classtest__tractography__display_1_1test__tractography__display.html',1,'test_tractography_display']]],
   ['test_5ftractography_5fdisplaytest_20',['test_tractography_displayTest',['../classtest__tractography__display_1_1test__tractography__displayTest.html',1,'test_tractography_display']]],
   ['test_5ftractography_5fdisplaywidget_21',['test_tractography_displayWidget',['../classtest__tractography__display_1_1test__tractography__displayWidget.html',1,'test_tractography_display']]],

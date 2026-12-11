@@ -1,6 +1,6 @@
 var searchData=
 [
-  ['qmrmlscenetractographydisplaymodel_0',['qmrmlscenetractographydisplaymodel',['../classqMRMLSceneTractographyDisplayModel.html',1,'qMRMLSceneTractographyDisplayModel'],['../classqMRMLSceneTractographyDisplayModel.html#a1e8fb0abe6bcf3b61df0fb89c4aba92c',1,'qMRMLSceneTractographyDisplayModel::qMRMLSceneTractographyDisplayModel()']]],
+  ['qmrmlscenetractographydisplaymodel_0',['qMRMLSceneTractographyDisplayModel',['../classqMRMLSceneTractographyDisplayModel.html',1,'qMRMLSceneTractographyDisplayModel'],['../classqMRMLSceneTractographyDisplayModel.html#a1e8fb0abe6bcf3b61df0fb89c4aba92c',1,'qMRMLSceneTractographyDisplayModel::qMRMLSceneTractographyDisplayModel()']]],
   ['qmrmlscenetractographydisplaymodelprivate_1',['qMRMLSceneTractographyDisplayModelPrivate',['../classqMRMLSceneTractographyDisplayModelPrivate.html',1,'']]],
   ['qmrmltractographydisplaytreeview_2',['qMRMLTractographyDisplayTreeView',['../classqMRMLTractographyDisplayTreeView.html',1,'']]],
   ['qmrmltractographydisplaytreeviewprivate_3',['qMRMLTractographyDisplayTreeViewPrivate',['../classqMRMLTractographyDisplayTreeViewPrivate.html',1,'']]],
