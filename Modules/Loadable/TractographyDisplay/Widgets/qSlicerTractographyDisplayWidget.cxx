@@ -81,7 +81,7 @@ void qSlicerTractographyDisplayWidgetPrivate::init()
 
   this->ColorBySolidColorPicker->setDialogOptions(ctkColorPickerButton::UseCTKColorDialog);
 
-  QObject::connect(this->ActiveTensorComboBox, SIGNAL(currentIndexChanged(QString)),
+  QObject::connect(this->ActiveTensorComboBox, SIGNAL(currentTextChanged(QString)),
                    q, SLOT(setActiveTensorName(QString)));
   QObject::connect( this->VisibilityCheckBox, SIGNAL(clicked(bool)), q, SLOT(setVisibility(bool)) );
   QObject::connect( this->ColorByCellScalarsRadioButton, SIGNAL(clicked()), q, SLOT(setColorByCellScalars()) );

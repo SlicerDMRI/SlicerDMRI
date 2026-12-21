@@ -219,7 +219,7 @@ void qSlicerTractographyInteractiveSeedingModuleWidget::setup()
                 SLOT(setStoppingCurvature(double)));
 
   QObject::connect(d->StoppingCriteriaComboBox,
-                SIGNAL(currentIndexChanged(const QString&)),
+                SIGNAL(currentTextChanged(const QString&)),
                 SLOT(setStoppingCriteria(const QString&)));
 
   QObject::connect(d->StoppingValueSpinBox,
@@ -247,7 +247,7 @@ void qSlicerTractographyInteractiveSeedingModuleWidget::setup()
                 SLOT(setFiducialRegionStep(double)));
 
   QObject::connect(d->DisplayTracksComboBox,
-                SIGNAL(currentIndexChanged(const QString&)),
+                SIGNAL(currentTextChanged(const QString&)),
                 SLOT(setTrackDisplayMode(const QString&)));
 
   QObject::connect(d->SeedSelectedCheckBox,

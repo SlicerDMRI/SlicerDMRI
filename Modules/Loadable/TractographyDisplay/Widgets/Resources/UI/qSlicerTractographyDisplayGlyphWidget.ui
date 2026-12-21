@@ -244,7 +244,7 @@
  <connections>
   <connection>
    <sender>GlyphTypeSelector</sender>
-   <signal>currentIndexChanged(QString)</signal>
+   <signal>currentTextChanged(QString)</signal>
    <receiver>GlyphSubPropertiesWidget</receiver>
    <slot>setWindowTitle(QString)</slot>
    <hints>
